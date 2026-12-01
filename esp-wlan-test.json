@@ -1,0 +1,8 @@
+{
+  "target": "esp32s3-n16r8-wlan-test",
+  "build": 2,
+  "version": "WLAN-Test 2",
+  "bytes": 1113968,
+  "sha256": "d9a6a1a65c7c5560dce802bb6db9e4e646a31391751e4857eac023709b06427d",
+  "signature": "oX+mYEAG1IQvqsf4NwQQ0yTNXaD5nDJq8R1+INX2WfJwNHCovdviUcr/UQKqKp1/y6GxD1J2T7qcZ+dPdYm9wvBolMiQKEd35tiNPyngW2jg1LAqa54lV6kyIZiGqZLNVtDAX5iMlKbevQklJfCukwzPboj3B1b6a2aTI+UBH2zikUPuiSWGIQ6Csxr2omf9UloqYYcJNJl7v1iDD9xRWwHD3ln+nNZWrZRQBDsLmVNngRFkLz1F+rCYlUIpxLeyzmB7XCu+lQILdn0es4Q1pRyI1/vOKDkQ8X7Z454nkHAkBGOi5dQmzETTKksQrjtJQgz2OkgYBbscpi+SvxDrzq4vLSwwf1aNRLLbX1U7BZQjT/QYRflKLif80HqhmQjVu85uQEBKT3u/6z+5rPKZq9VQlly2jqaaRRMqRHzeQPYtiv8iWw2rrsEAGkjO8FRuJLlMZ9k0Drc4/wrZ2K89wPDVYU6X1TuGw/kzCLMcRp08PpABD3xaBLBd1gNGrrHU"
+}
